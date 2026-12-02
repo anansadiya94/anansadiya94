@@ -6,6 +6,12 @@ Founding Engineer at **Timeto**. I build native iOS apps with SwiftUI and The Co
 
 [Racely](https://racely.dev) is a race log for runners. Log your finish times, plan upcoming races with goal times and countdowns, and see your personal records over time.
 
+<p align="center">
+  <a href="https://racely.dev"><img src="assets/racely-01-race-log.png" width="240" alt="Racely race log with finish times, pace and PRs"></a>
+  <a href="https://racely.dev"><img src="assets/racely-02-result-card.png" width="240" alt="Racely shareable result card for the Chicago Marathon"></a>
+  <a href="https://racely.dev"><img src="assets/racely-04-stats.png" width="240" alt="Racely statistics with totals and fastest times by distance"></a>
+</p>
+
 - Past and upcoming races, with PRs by distance and pace trends
 - Strava import for activities tagged as races
 - Backyard ultras: yards, loop splits, and how the race ended
